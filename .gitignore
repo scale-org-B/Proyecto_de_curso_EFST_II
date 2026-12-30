@@ -1,0 +1,7 @@
+
+# NetBeans - solo privados
+/nbproject/private/
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
